@@ -56,8 +56,8 @@
     </rect>
     <!-- cycling roles -->
     <g class="role">
-      <text x="60" y="178" opacity="0">Forward Deployed Engineer (AI)
-        <animate attributeName="opacity" values="0;1;1;0;0;0;0" keyTimes="0;0.08;0.3;0.36;0.37;0.99;1" dur="12s" repeatCount="indefinite"/>
+      <text x="60" y="178" opacity="1">Forward Deployed Engineer (AI)
+        <animate attributeName="opacity" values="1;1;1;0;0;0;1" keyTimes="0;0.08;0.3;0.36;0.37;0.99;1" dur="12s" repeatCount="indefinite"/>
       </text>
       <text x="60" y="178" opacity="0">Senior Backend Engineer · PHP/Laravel · Python/FastAPI
         <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.36;0.42;0.63;0.69;0.99;1" dur="12s" repeatCount="indefinite"/>
