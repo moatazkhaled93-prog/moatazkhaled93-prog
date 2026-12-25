@@ -21,6 +21,7 @@ I turn business requirements into working software and take AI features from pro
 
 | Project | What it is | Install |
 |---|---|---|
+| [**rag-eval-service**](https://github.com/moatazkhaled93-prog/rag-eval-service) <br> <img src="https://img.shields.io/badge/tests-22%20passing-2ea44f" alt="tests"> | RAG service (FastAPI + ChromaDB, pluggable embeddings/generators) with a reproducible evaluation harness — hit@1 0.96, hit@3 1.00, p95 18.7 ms on CPU | `make install && make ingest && make run` |
 | [**wasaas-laravel**](https://github.com/moatazkhaled93-prog/wasaas-laravel) <br> <a href="https://packagist.org/packages/wasaas/wasaas-php"><img src="https://img.shields.io/packagist/v/wasaas/wasaas-php?label=packagist" alt="Packagist"></a> | PHP / Laravel SDK for the Wasaas WhatsApp API — messages, signed webhooks, number validation | `composer require wasaas/wasaas-php` |
 | [**wasaas-node**](https://github.com/moatazkhaled93-prog/wasaas-node) <br> <a href="https://www.npmjs.com/package/wasaas"><img src="https://img.shields.io/npm/v/wasaas?label=npm" alt="npm"></a> | Typed Node.js SDK for the same API (Node 18+, native `fetch`) | `npm install wasaas` |
 | [**n8n-nodes-wasaas**](https://github.com/moatazkhaled93-prog/n8n-nodes-wasaas) <br> <a href="https://www.npmjs.com/package/n8n-nodes-wasaas"><img src="https://img.shields.io/npm/v/n8n-nodes-wasaas?label=npm" alt="npm"></a> | n8n community node: send messages, validate numbers, HMAC-verified webhook trigger | `npm install n8n-nodes-wasaas` |
