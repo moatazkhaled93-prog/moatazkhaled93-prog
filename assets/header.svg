@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Moataz Khaled — Forward Deployed Engineer (AI)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1a33">
+        <animate attributeName="stop-color" values="#0b1a33;#0f2a52;#0b1a33" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#143a6e">
+        <animate attributeName="stop-color" values="#143a6e;#1e4f8f;#143a6e" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0%" stop-color="#5ab4ff"/>
+      <stop offset="100%" stop-color="#9ad8ff"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="300" rx="18"/></clipPath>
+    <style>
+      .name { font: 700 56px/1 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #ffffff; }
+      .role { font: 500 28px/1 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #bfe0ff; }
+      .sub  { font: 400 19px/1 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #dbe9ff; }
+      .tag  { font: 500 15px/1 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #0b1a33; }
+      .node { fill: #7cc4ff; }
+      .edge { stroke: #5a93d6; stroke-width: 1; opacity: .45; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <!-- animated network, right side -->
+    <g>
+      <line class="edge" x1="900" y1="60" x2="1010" y2="120"/>
+      <line class="edge" x1="1010" y1="120" x2="1120" y2="70"/>
+      <line class="edge" x1="1010" y1="120" x2="960" y2="220"/>
+      <line class="edge" x1="960" y1="220" x2="1090" y2="240"/>
+      <line class="edge" x1="1090" y1="240" x2="1150" y2="160"/>
+      <line class="edge" x1="1120" y1="70" x2="1150" y2="160"/>
+      <line class="edge" x1="900" y1="60" x2="960" y2="220"/>
+      <line class="edge" x1="840" y1="170" x2="960" y2="220"/>
+      <line class="edge" x1="840" y1="170" x2="900" y2="60"/>
+      <g class="node">
+        <circle cx="900" cy="60" r="4"><animate attributeName="r" values="4;6;4" dur="3s" repeatCount="indefinite"/></circle>
+        <circle cx="1010" cy="120" r="5"><animate attributeName="r" values="5;7;5" dur="4s" repeatCount="indefinite"/></circle>
+        <circle cx="1120" cy="70" r="4"><animate attributeName="r" values="4;6;4" dur="3.5s" repeatCount="indefinite"/></circle>
+        <circle cx="960" cy="220" r="5"><animate attributeName="r" values="5;7;5" dur="4.5s" repeatCount="indefinite"/></circle>
+        <circle cx="1090" cy="240" r="4"><animate attributeName="r" values="4;6;4" dur="3.2s" repeatCount="indefinite"/></circle>
+        <circle cx="1150" cy="160" r="4"><animate attributeName="r" values="4;6;4" dur="3.8s" repeatCount="indefinite"/></circle>
+        <circle cx="840" cy="170" r="4"><animate attributeName="r" values="4;6;4" dur="4.2s" repeatCount="indefinite"/></circle>
+      </g>
+      <!-- travelling pulse along one edge -->
+      <circle r="3" fill="#ffffff">
+        <animateMotion dur="2.5s" repeatCount="indefinite" path="M900,60 L1010,120 L960,220 L1090,240"/>
+      </circle>
+    </g>
+    <!-- text -->
+    <text class="name" x="60" y="110">Moataz Khaled</text>
+    <rect x="60" y="128" width="120" height="4" rx="2" fill="url(#accent)">
+      <animate attributeName="width" values="120;260;120" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <!-- cycling roles -->
+    <g class="role">
+      <text x="60" y="178" opacity="0">Forward Deployed Engineer (AI)
+        <animate attributeName="opacity" values="0;1;1;0;0;0;0" keyTimes="0;0.08;0.3;0.36;0.37;0.99;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="60" y="178" opacity="0">Senior Backend Engineer · PHP/Laravel · Python/FastAPI
+        <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.36;0.42;0.63;0.69;0.99;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="60" y="178" opacity="0">Technical Team Lead · LLM integration in production
+        <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.69;0.75;0.94;0.99;0.999;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <text class="sub" x="60" y="214">8+ years shipping backend systems for UK &amp; MENA clients · Alexandria, Egypt · Open to remote / relocation</text>
+    <!-- tags -->
+    <g transform="translate(60,240)">
+      <rect width="96" height="28" rx="14" fill="#9ad8ff"/><text class="tag" x="48" y="19" text-anchor="middle">LangChain</text>
+      <rect x="106" width="86" height="28" rx="14" fill="#9ad8ff"/><text class="tag" x="149" y="19" text-anchor="middle">FastAPI</text>
+      <rect x="202" width="80" height="28" rx="14" fill="#9ad8ff"/><text class="tag" x="242" y="19" text-anchor="middle">Laravel</text>
+      <rect x="292" width="120" height="28" rx="14" fill="#9ad8ff"/><text class="tag" x="352" y="19" text-anchor="middle">Microservices</text>
+      <rect x="422" width="96" height="28" rx="14" fill="#9ad8ff"/><text class="tag" x="470" y="19" text-anchor="middle">RabbitMQ</text>
+      <rect x="528" width="110" height="28" rx="14" fill="#9ad8ff"/><text class="tag" x="583" y="19" text-anchor="middle">Docker · CI/CD</text>
+    </g>
+  </g>
+</svg>
